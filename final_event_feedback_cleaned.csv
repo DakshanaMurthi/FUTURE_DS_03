@@ -1,0 +1,501 @@
+Timestamp,Student_ID,Department,Year,Event_Name,Event_Type,Rating,Comments,Suggestions,Sentiment_Score,Sentiment
+16-01-2024 03:29,STU1000,CSE,4th,Tech Workshop,Workshop,5,Great management and smooth flow.,Need more interactive sessions.,0.6000000000000001,Positive
+24-01-2024 06:11,STU1001,IT,3rd,Cultural Fest,Cultural,2,Speaker was not engaging.,Improve sound quality.,-0.2,Neutral
+17-01-2024 03:09,STU1002,CIVIL,2nd,Tech Workshop,Workshop,1,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+28-01-2024 23:39,STU1003,IT,1st,Cultural Fest,Cultural,1,Speaker was not engaging.,Reduce event duration.,-0.2,Neutral
+14-01-2024 07:36,STU1004,EEE,1st,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Add more hands-on activities.,0.4,Positive
+10-01-2024 08:31,STU1005,IT,4th,Hackathon,Hackathon,5,"Loved the event, very useful.",Provide refreshments.,0.5449999999999999,Positive
+22-01-2024 02:33,STU1006,EEE,3rd,Cultural Fest,Cultural,5,"Great session, I learned a lot!",Better seating arrangement needed.,1.0,Positive
+07-01-2024 09:04,STU1007,ECE,2nd,Tech Workshop,Workshop,5,"Loved the event, very useful.",Improve sound quality.,0.5449999999999999,Positive
+10-01-2024 20:46,STU1008,ECE,4th,Tech Workshop,Workshop,5,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+19-01-2024 04:37,STU1009,MECH,1st,AI Seminar,Seminar,3,"Good, but timing could be better.",Add more hands-on activities.,0.6,Positive
+05-01-2024 14:32,STU1010,MECH,2nd,Tech Workshop,Workshop,5,The speaker was excellent and engaging.,Need more interactive sessions.,0.7,Positive
+23-01-2024 16:54,STU1011,ECE,3rd,Guest Lecture,Lecture,4,The event was very informative and well organized.,Add more hands-on activities.,0.2,Neutral
+15-01-2024 01:45,STU1012,MECH,4th,Tech Workshop,Workshop,2,The event was boring and poorly organized.,Better seating arrangement needed.,-0.7,Negative
+17-01-2024 23:52,STU1013,EEE,3rd,Robotics Demo,Workshop,5,The speaker was excellent and engaging.,Increase Q&A time.,0.7,Positive
+20-01-2024 09:45,STU1014,CSE,4th,Tech Workshop,Workshop,3,Content was fine but not very engaging.,Improve event coordination.,0.13141025641025642,Neutral
+12-01-2024 16:53,STU1015,MECH,2nd,Robotics Demo,Workshop,3,The event was okay but could be improved.,Provide refreshments.,0.5,Positive
+24-01-2024 12:53,STU1016,CIVIL,1st,Cultural Fest,Cultural,5,"Loved the event, very useful.",Increase Q&A time.,0.5449999999999999,Positive
+29-01-2024 11:38,STU1017,CSE,3rd,AI Seminar,Seminar,4,Amazing experience; very well coordinated.,Better seating arrangement needed.,0.4,Positive
+25-01-2024 22:18,STU1018,ECE,1st,Hackathon,Hackathon,3,Content was fine but not very engaging.,Add more hands-on activities.,0.13141025641025642,Neutral
+23-01-2024 19:30,STU1019,ECE,4th,Cultural Fest,Cultural,4,The speaker was excellent and engaging.,Improve event coordination.,0.7,Positive
+04-02-2024 02:06,STU1020,IT,4th,Guest Lecture,Lecture,3,Average experience overall.,Reduce event duration.,-0.075,Neutral
+24-01-2024 20:39,STU1021,IT,3rd,Robotics Demo,Workshop,5,"Great session, I learned a lot!",Reduce event duration.,1.0,Positive
+13-01-2024 03:27,STU1022,MECH,1st,Guest Lecture,Lecture,1,Very lengthy and not useful.,Better seating arrangement needed.,0.02500000000000001,Neutral
+04-02-2024 10:00,STU1023,MECH,1st,AI Seminar,Seminar,5,"Loved the event, very useful.",Provide refreshments.,0.5449999999999999,Positive
+15-01-2024 02:03,STU1024,CIVIL,2nd,Guest Lecture,Lecture,1,Speaker was not engaging.,Need more interactive sessions.,-0.2,Neutral
+13-01-2024 11:49,STU1025,MECH,3rd,AI Seminar,Seminar,3,Average experience overall.,Improve sound quality.,-0.075,Neutral
+11-01-2024 13:33,STU1026,EEE,3rd,Cultural Fest,Cultural,4,The event was very informative and well organized.,Add more hands-on activities.,0.2,Neutral
+10-01-2024 02:53,STU1027,MECH,3rd,Hackathon,Hackathon,1,Speaker was not engaging.,Need more interactive sessions.,-0.2,Neutral
+04-01-2024 18:20,STU1028,MECH,1st,Hackathon,Hackathon,4,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+20-01-2024 12:24,STU1029,EEE,4th,Hackathon,Hackathon,1,The audio system was bad.,Need more interactive sessions.,-0.6999999999999998,Negative
+18-01-2024 20:14,STU1030,ECE,1st,Robotics Demo,Workshop,5,The event was very informative and well organized.,Improve sound quality.,0.2,Neutral
+16-01-2024 15:15,STU1031,CIVIL,2nd,Tech Workshop,Workshop,4,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+19-01-2024 21:59,STU1032,IT,1st,Hackathon,Hackathon,5,The event was very informative and well organized.,Reduce event duration.,0.2,Neutral
+20-01-2024 05:43,STU1033,MECH,3rd,Hackathon,Hackathon,1,The event was boring and poorly organized.,Increase Q&A time.,-0.7,Negative
+30-01-2024 00:41,STU1034,IT,3rd,Hackathon,Hackathon,5,"Loved the event, very useful.",Improve event coordination.,0.5449999999999999,Positive
+14-01-2024 06:12,STU1035,ECE,3rd,Cultural Fest,Cultural,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+26-01-2024 00:08,STU1036,ECE,3rd,Hackathon,Hackathon,5,The event was very informative and well organized.,Increase Q&A time.,0.2,Neutral
+14-01-2024 01:09,STU1037,CIVIL,4th,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+05-01-2024 05:48,STU1038,CIVIL,2nd,AI Seminar,Seminar,3,"Good, but timing could be better.",Provide refreshments.,0.6,Positive
+08-01-2024 22:23,STU1039,EEE,1st,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Add more hands-on activities.,0.41666666666666663,Positive
+19-01-2024 18:22,STU1040,CIVIL,1st,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Improve sound quality.,0.4,Positive
+01-01-2024 10:41,STU1041,IT,3rd,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+02-01-2024 20:18,STU1042,CSE,1st,Hackathon,Hackathon,4,The speaker was excellent and engaging.,Increase Q&A time.,0.7,Positive
+06-01-2024 01:48,STU1043,EEE,2nd,Cultural Fest,Cultural,5,"Loved the event, very useful.",Add more hands-on activities.,0.5449999999999999,Positive
+29-01-2024 00:54,STU1044,EEE,1st,AI Seminar,Seminar,4,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+30-01-2024 04:06,STU1045,ECE,3rd,Guest Lecture,Lecture,3,Average experience overall.,Increase Q&A time.,-0.075,Neutral
+21-01-2024 23:46,STU1046,CIVIL,2nd,Hackathon,Hackathon,2,Not satisfied; the content was too basic.,Provide refreshments.,-0.125,Neutral
+03-01-2024 02:22,STU1047,CIVIL,2nd,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+17-01-2024 09:57,STU1048,IT,1st,Guest Lecture,Lecture,4,Great management and smooth flow.,Add more hands-on activities.,0.6000000000000001,Positive
+06-01-2024 05:24,STU1049,IT,2nd,Guest Lecture,Lecture,5,Great management and smooth flow.,Better seating arrangement needed.,0.6000000000000001,Positive
+16-01-2024 17:46,STU1050,IT,2nd,Hackathon,Hackathon,3,"The session was decent, nothing exceptional.",Provide refreshments.,0.41666666666666663,Positive
+25-01-2024 19:17,STU1051,EEE,4th,AI Seminar,Seminar,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+08-01-2024 01:17,STU1052,IT,2nd,Guest Lecture,Lecture,4,Great management and smooth flow.,Increase Q&A time.,0.6000000000000001,Positive
+14-01-2024 04:08,STU1053,IT,4th,Tech Workshop,Workshop,5,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+27-01-2024 06:37,STU1054,CIVIL,3rd,Cultural Fest,Cultural,4,The speaker was excellent and engaging.,Reduce event duration.,0.7,Positive
+02-02-2024 09:02,STU1055,MECH,3rd,Hackathon,Hackathon,2,The event was boring and poorly organized.,Improve sound quality.,-0.7,Negative
+04-01-2024 15:30,STU1056,IT,3rd,Hackathon,Hackathon,1,Very lengthy and not useful.,Need more interactive sessions.,0.02500000000000001,Neutral
+09-01-2024 08:24,STU1057,MECH,2nd,Hackathon,Hackathon,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+18-01-2024 21:03,STU1058,IT,4th,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+17-01-2024 06:51,STU1059,CSE,1st,Cultural Fest,Cultural,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+17-01-2024 07:10,STU1060,CIVIL,1st,Robotics Demo,Workshop,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+07-01-2024 02:12,STU1061,CIVIL,1st,Tech Workshop,Workshop,4,Great management and smooth flow.,Better seating arrangement needed.,0.6000000000000001,Positive
+29-01-2024 23:48,STU1062,EEE,2nd,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Improve event coordination.,1.0,Positive
+10-01-2024 22:36,STU1063,IT,2nd,Guest Lecture,Lecture,4,The speaker was excellent and engaging.,Reduce event duration.,0.7,Positive
+04-01-2024 04:36,STU1064,IT,1st,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+29-01-2024 09:44,STU1065,ECE,2nd,Hackathon,Hackathon,3,The event was okay but could be improved.,Reduce event duration.,0.5,Positive
+13-01-2024 23:03,STU1066,IT,3rd,Cultural Fest,Cultural,4,Amazing experience; very well coordinated.,Better seating arrangement needed.,0.4,Positive
+20-01-2024 10:09,STU1067,MECH,3rd,Hackathon,Hackathon,3,"Good, but timing could be better.",Provide refreshments.,0.6,Positive
+26-01-2024 11:40,STU1068,CSE,4th,Guest Lecture,Lecture,5,"Great session, I learned a lot!",Need more interactive sessions.,1.0,Positive
+05-01-2024 04:19,STU1069,IT,4th,Hackathon,Hackathon,4,Great management and smooth flow.,Reduce event duration.,0.6000000000000001,Positive
+16-01-2024 05:21,STU1070,MECH,2nd,AI Seminar,Seminar,3,Average experience overall.,Improve event coordination.,-0.075,Neutral
+01-02-2024 03:44,STU1071,ECE,1st,Cultural Fest,Cultural,5,The event was very informative and well organized.,Provide refreshments.,0.2,Neutral
+26-01-2024 04:53,STU1072,EEE,1st,Tech Workshop,Workshop,3,The event was okay but could be improved.,Better seating arrangement needed.,0.5,Positive
+21-01-2024 15:39,STU1073,MECH,2nd,Cultural Fest,Cultural,2,Speaker was not engaging.,Improve event coordination.,-0.2,Neutral
+29-01-2024 05:18,STU1074,EEE,2nd,Tech Workshop,Workshop,5,Great management and smooth flow.,Increase Q&A time.,0.6000000000000001,Positive
+09-01-2024 18:05,STU1075,CSE,4th,Hackathon,Hackathon,4,Great management and smooth flow.,Better seating arrangement needed.,0.6000000000000001,Positive
+02-02-2024 19:52,STU1076,IT,3rd,Guest Lecture,Lecture,1,Speaker was not engaging.,Improve event coordination.,-0.2,Neutral
+01-01-2024 13:37,STU1077,CSE,3rd,Tech Workshop,Workshop,5,Great management and smooth flow.,Better seating arrangement needed.,0.6000000000000001,Positive
+30-01-2024 20:19,STU1078,CIVIL,3rd,Robotics Demo,Workshop,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+07-01-2024 17:23,STU1079,ECE,3rd,Robotics Demo,Workshop,4,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+05-01-2024 16:14,STU1080,CSE,3rd,Robotics Demo,Workshop,4,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+23-01-2024 15:19,STU1081,EEE,3rd,Hackathon,Hackathon,3,Average experience overall.,Reduce event duration.,-0.075,Neutral
+01-02-2024 13:09,STU1082,MECH,3rd,AI Seminar,Seminar,5,The event was very informative and well organized.,Better seating arrangement needed.,0.2,Neutral
+28-01-2024 22:28,STU1083,IT,3rd,Cultural Fest,Cultural,5,"Great session, I learned a lot!",Reduce event duration.,1.0,Positive
+04-02-2024 11:01,STU1084,ECE,3rd,Hackathon,Hackathon,5,The event was very informative and well organized.,Add more hands-on activities.,0.2,Neutral
+01-02-2024 18:11,STU1085,ECE,1st,Hackathon,Hackathon,5,Great management and smooth flow.,Reduce event duration.,0.6000000000000001,Positive
+28-01-2024 05:26,STU1086,CSE,1st,Tech Workshop,Workshop,5,Great management and smooth flow.,Increase Q&A time.,0.6000000000000001,Positive
+31-01-2024 01:49,STU1087,CSE,3rd,Robotics Demo,Workshop,1,Speaker was not engaging.,Need more interactive sessions.,-0.2,Neutral
+17-01-2024 02:15,STU1088,CSE,3rd,Hackathon,Hackathon,5,Great management and smooth flow.,Better seating arrangement needed.,0.6000000000000001,Positive
+04-01-2024 08:34,STU1089,CSE,2nd,Robotics Demo,Workshop,5,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+16-01-2024 01:27,STU1090,CIVIL,4th,Cultural Fest,Cultural,1,Speaker was not engaging.,Reduce event duration.,-0.2,Neutral
+23-01-2024 00:53,STU1091,IT,2nd,AI Seminar,Seminar,5,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+12-01-2024 20:48,STU1092,CSE,3rd,Hackathon,Hackathon,4,The speaker was excellent and engaging.,Reduce event duration.,0.7,Positive
+21-01-2024 06:14,STU1093,ECE,2nd,Guest Lecture,Lecture,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+27-01-2024 16:22,STU1094,MECH,4th,Hackathon,Hackathon,4,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+02-01-2024 15:54,STU1095,MECH,3rd,Robotics Demo,Workshop,5,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+16-01-2024 05:16,STU1096,CSE,1st,AI Seminar,Seminar,5,Great management and smooth flow.,Add more hands-on activities.,0.6000000000000001,Positive
+30-01-2024 07:35,STU1097,ECE,4th,Hackathon,Hackathon,4,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+12-01-2024 21:35,STU1098,IT,4th,AI Seminar,Seminar,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+17-01-2024 05:57,STU1099,ECE,2nd,Cultural Fest,Cultural,4,"Loved the event, very useful.",Improve event coordination.,0.5449999999999999,Positive
+26-01-2024 12:30,STU1100,EEE,3rd,AI Seminar,Seminar,5,Great management and smooth flow.,Reduce event duration.,0.6000000000000001,Positive
+07-01-2024 14:34,STU1101,CSE,3rd,Cultural Fest,Cultural,2,The event was boring and poorly organized.,Add more hands-on activities.,-0.7,Negative
+12-01-2024 09:22,STU1102,IT,3rd,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+26-01-2024 21:32,STU1103,CIVIL,4th,AI Seminar,Seminar,4,"Great session, I learned a lot!",Need more interactive sessions.,1.0,Positive
+08-01-2024 20:01,STU1104,CSE,2nd,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+25-01-2024 04:45,STU1105,MECH,2nd,AI Seminar,Seminar,1,The audio system was bad.,Improve sound quality.,-0.6999999999999998,Negative
+15-01-2024 21:05,STU1106,EEE,2nd,Hackathon,Hackathon,4,The event was very informative and well organized.,Reduce event duration.,0.2,Neutral
+08-01-2024 01:43,STU1107,MECH,3rd,Hackathon,Hackathon,4,Great management and smooth flow.,Improve sound quality.,0.6000000000000001,Positive
+05-01-2024 07:49,STU1108,CIVIL,1st,Cultural Fest,Cultural,1,Speaker was not engaging.,Increase Q&A time.,-0.2,Neutral
+05-01-2024 22:55,STU1109,CIVIL,4th,Hackathon,Hackathon,4,Great management and smooth flow.,Add more hands-on activities.,0.6000000000000001,Positive
+20-01-2024 07:06,STU1110,MECH,3rd,Hackathon,Hackathon,4,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+04-01-2024 08:53,STU1111,CIVIL,3rd,Tech Workshop,Workshop,1,Not satisfied; the content was too basic.,Better seating arrangement needed.,-0.125,Neutral
+12-01-2024 01:40,STU1112,IT,3rd,Cultural Fest,Cultural,4,"Great session, I learned a lot!",Improve sound quality.,1.0,Positive
+04-01-2024 07:07,STU1113,EEE,3rd,AI Seminar,Seminar,4,Great management and smooth flow.,Provide refreshments.,0.6000000000000001,Positive
+25-01-2024 09:47,STU1114,IT,4th,Robotics Demo,Workshop,4,The event was very informative and well organized.,Provide refreshments.,0.2,Neutral
+05-01-2024 11:56,STU1115,ECE,1st,Hackathon,Hackathon,4,The event was very informative and well organized.,Increase Q&A time.,0.2,Neutral
+31-01-2024 16:32,STU1116,MECH,4th,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+07-01-2024 10:36,STU1117,CSE,1st,Hackathon,Hackathon,1,The audio system was bad.,Add more hands-on activities.,-0.6999999999999998,Negative
+15-01-2024 03:18,STU1118,CSE,3rd,Robotics Demo,Workshop,5,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+13-01-2024 02:11,STU1119,ECE,1st,Tech Workshop,Workshop,3,"Good, but timing could be better.",Reduce event duration.,0.6,Positive
+19-01-2024 02:34,STU1120,EEE,4th,Guest Lecture,Lecture,2,Not satisfied; the content was too basic.,Provide refreshments.,-0.125,Neutral
+15-01-2024 04:48,STU1121,ECE,3rd,Hackathon,Hackathon,3,The event was okay but could be improved.,Increase Q&A time.,0.5,Positive
+06-01-2024 19:43,STU1122,CSE,1st,AI Seminar,Seminar,3,"The session was decent, nothing exceptional.",Provide refreshments.,0.41666666666666663,Positive
+17-01-2024 03:47,STU1123,EEE,3rd,Hackathon,Hackathon,4,The event was very informative and well organized.,Improve event coordination.,0.2,Neutral
+10-01-2024 15:16,STU1124,IT,4th,Hackathon,Hackathon,5,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+29-01-2024 21:54,STU1125,EEE,1st,Hackathon,Hackathon,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+21-01-2024 22:13,STU1126,CSE,3rd,Guest Lecture,Lecture,1,The event was boring and poorly organized.,Reduce event duration.,-0.7,Negative
+04-02-2024 06:17,STU1127,IT,3rd,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+03-01-2024 02:21,STU1128,ECE,1st,Hackathon,Hackathon,2,Very lengthy and not useful.,Need more interactive sessions.,0.02500000000000001,Neutral
+01-02-2024 10:05,STU1129,ECE,1st,Robotics Demo,Workshop,5,The speaker was excellent and engaging.,Reduce event duration.,0.7,Positive
+20-01-2024 08:18,STU1130,EEE,2nd,AI Seminar,Seminar,4,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+10-01-2024 10:28,STU1131,ECE,3rd,Cultural Fest,Cultural,4,The event was very informative and well organized.,Better seating arrangement needed.,0.2,Neutral
+17-01-2024 15:31,STU1132,EEE,4th,Cultural Fest,Cultural,1,Not satisfied; the content was too basic.,Improve event coordination.,-0.125,Neutral
+16-01-2024 21:39,STU1133,IT,1st,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Add more hands-on activities.,0.41666666666666663,Positive
+03-02-2024 09:43,STU1134,MECH,3rd,Cultural Fest,Cultural,3,Average experience overall.,Need more interactive sessions.,-0.075,Neutral
+01-01-2024 10:02,STU1135,ECE,2nd,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Improve sound quality.,0.4,Positive
+23-01-2024 01:38,STU1136,CSE,1st,Guest Lecture,Lecture,4,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+20-01-2024 01:42,STU1137,CSE,1st,Hackathon,Hackathon,4,"Loved the event, very useful.",Better seating arrangement needed.,0.5449999999999999,Positive
+10-01-2024 14:32,STU1138,ECE,1st,Robotics Demo,Workshop,4,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+16-01-2024 14:44,STU1139,ECE,3rd,Guest Lecture,Lecture,3,Content was fine but not very engaging.,Need more interactive sessions.,0.13141025641025642,Neutral
+08-01-2024 15:19,STU1140,EEE,4th,Tech Workshop,Workshop,5,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+04-01-2024 19:16,STU1141,ECE,3rd,Tech Workshop,Workshop,1,The event was boring and poorly organized.,Provide refreshments.,-0.7,Negative
+23-01-2024 02:58,STU1142,CIVIL,3rd,Hackathon,Hackathon,4,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+04-01-2024 17:43,STU1143,EEE,2nd,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Reduce event duration.,1.0,Positive
+27-01-2024 14:20,STU1144,IT,4th,Robotics Demo,Workshop,3,Average experience overall.,Provide refreshments.,-0.075,Neutral
+27-01-2024 01:32,STU1145,CSE,1st,AI Seminar,Seminar,5,"Great session, I learned a lot!",Improve sound quality.,1.0,Positive
+11-01-2024 11:33,STU1146,CSE,2nd,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+23-01-2024 06:06,STU1147,EEE,3rd,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+02-01-2024 20:00,STU1148,ECE,1st,Robotics Demo,Workshop,2,Very lengthy and not useful.,Need more interactive sessions.,0.02500000000000001,Neutral
+16-01-2024 03:23,STU1149,CSE,1st,Cultural Fest,Cultural,4,The speaker was excellent and engaging.,Provide refreshments.,0.7,Positive
+05-01-2024 05:20,STU1150,MECH,1st,Hackathon,Hackathon,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+13-01-2024 12:08,STU1151,CIVIL,4th,Cultural Fest,Cultural,1,The audio system was bad.,Better seating arrangement needed.,-0.6999999999999998,Negative
+01-01-2024 05:26,STU1152,CIVIL,3rd,Robotics Demo,Workshop,5,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+23-01-2024 04:19,STU1153,MECH,3rd,Guest Lecture,Lecture,3,Content was fine but not very engaging.,Need more interactive sessions.,0.13141025641025642,Neutral
+10-01-2024 23:15,STU1154,EEE,1st,Tech Workshop,Workshop,2,Not satisfied; the content was too basic.,Better seating arrangement needed.,-0.125,Neutral
+26-01-2024 07:29,STU1155,MECH,2nd,Robotics Demo,Workshop,3,"Good, but timing could be better.",Better seating arrangement needed.,0.6,Positive
+02-01-2024 18:43,STU1156,EEE,2nd,Hackathon,Hackathon,2,Speaker was not engaging.,Improve event coordination.,-0.2,Neutral
+01-01-2024 10:01,STU1157,EEE,1st,Guest Lecture,Lecture,4,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+16-01-2024 21:48,STU1158,EEE,2nd,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Add more hands-on activities.,1.0,Positive
+17-01-2024 08:01,STU1159,CIVIL,3rd,Robotics Demo,Workshop,3,"The session was decent, nothing exceptional.",Reduce event duration.,0.41666666666666663,Positive
+09-01-2024 14:46,STU1160,MECH,3rd,Tech Workshop,Workshop,5,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+04-02-2024 06:48,STU1161,EEE,4th,AI Seminar,Seminar,3,Average experience overall.,Add more hands-on activities.,-0.075,Neutral
+19-01-2024 18:46,STU1162,CIVIL,4th,Guest Lecture,Lecture,5,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+05-01-2024 10:11,STU1163,CIVIL,2nd,Robotics Demo,Workshop,4,The event was very informative and well organized.,Improve event coordination.,0.2,Neutral
+06-01-2024 07:16,STU1164,ECE,1st,Cultural Fest,Cultural,4,The event was very informative and well organized.,Improve event coordination.,0.2,Neutral
+25-01-2024 18:59,STU1165,MECH,3rd,Cultural Fest,Cultural,2,Speaker was not engaging.,Reduce event duration.,-0.2,Neutral
+13-01-2024 19:24,STU1166,IT,2nd,Robotics Demo,Workshop,4,Great management and smooth flow.,Improve sound quality.,0.6000000000000001,Positive
+11-01-2024 11:17,STU1167,MECH,2nd,Guest Lecture,Lecture,5,The event was very informative and well organized.,Increase Q&A time.,0.2,Neutral
+04-01-2024 04:50,STU1168,IT,4th,Cultural Fest,Cultural,4,Great management and smooth flow.,Reduce event duration.,0.6000000000000001,Positive
+06-01-2024 03:19,STU1169,ECE,3rd,Tech Workshop,Workshop,3,The event was okay but could be improved.,Provide refreshments.,0.5,Positive
+09-01-2024 13:40,STU1170,CIVIL,3rd,Robotics Demo,Workshop,3,The event was okay but could be improved.,Reduce event duration.,0.5,Positive
+13-01-2024 09:17,STU1171,ECE,1st,Cultural Fest,Cultural,4,The event was very informative and well organized.,Reduce event duration.,0.2,Neutral
+28-01-2024 01:08,STU1172,MECH,2nd,Tech Workshop,Workshop,5,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+18-01-2024 19:21,STU1173,EEE,3rd,Tech Workshop,Workshop,4,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+19-01-2024 07:42,STU1174,MECH,3rd,Robotics Demo,Workshop,3,"Good, but timing could be better.",Provide refreshments.,0.6,Positive
+20-01-2024 01:16,STU1175,ECE,4th,Hackathon,Hackathon,3,The event was okay but could be improved.,Provide refreshments.,0.5,Positive
+20-01-2024 13:00,STU1176,ECE,2nd,Cultural Fest,Cultural,4,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+07-01-2024 19:49,STU1177,EEE,4th,AI Seminar,Seminar,4,"Great session, I learned a lot!",Provide refreshments.,1.0,Positive
+09-01-2024 10:58,STU1178,IT,4th,Tech Workshop,Workshop,2,Bad coordination and poor management.,Provide refreshments.,-0.5499999999999999,Negative
+21-01-2024 17:39,STU1179,IT,4th,Tech Workshop,Workshop,5,The speaker was excellent and engaging.,Need more interactive sessions.,0.7,Positive
+29-01-2024 02:20,STU1180,CSE,3rd,Robotics Demo,Workshop,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+25-01-2024 18:40,STU1181,CIVIL,3rd,Guest Lecture,Lecture,2,Very lengthy and not useful.,Provide refreshments.,0.02500000000000001,Neutral
+08-01-2024 16:20,STU1182,IT,3rd,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+30-01-2024 10:25,STU1183,EEE,3rd,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Need more interactive sessions.,1.0,Positive
+17-01-2024 04:06,STU1184,CIVIL,4th,Robotics Demo,Workshop,4,"Loved the event, very useful.",Increase Q&A time.,0.5449999999999999,Positive
+28-01-2024 19:04,STU1185,ECE,4th,Hackathon,Hackathon,2,Speaker was not engaging.,Reduce event duration.,-0.2,Neutral
+07-01-2024 12:24,STU1186,IT,3rd,Robotics Demo,Workshop,2,Not satisfied; the content was too basic.,Improve event coordination.,-0.125,Neutral
+01-02-2024 13:11,STU1187,EEE,1st,Robotics Demo,Workshop,4,The event was very informative and well organized.,Improve event coordination.,0.2,Neutral
+26-01-2024 23:10,STU1188,ECE,3rd,Robotics Demo,Workshop,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+21-01-2024 01:58,STU1189,IT,1st,Guest Lecture,Lecture,5,Great management and smooth flow.,Add more hands-on activities.,0.6000000000000001,Positive
+19-01-2024 05:43,STU1190,ECE,4th,Tech Workshop,Workshop,2,Bad coordination and poor management.,Provide refreshments.,-0.5499999999999999,Negative
+04-01-2024 01:02,STU1191,ECE,1st,Hackathon,Hackathon,4,"Loved the event, very useful.",Provide refreshments.,0.5449999999999999,Positive
+02-01-2024 22:43,STU1192,IT,4th,AI Seminar,Seminar,3,"Good, but timing could be better.",Need more interactive sessions.,0.6,Positive
+12-01-2024 00:25,STU1193,IT,2nd,AI Seminar,Seminar,5,Great management and smooth flow.,Add more hands-on activities.,0.6000000000000001,Positive
+15-01-2024 09:51,STU1194,IT,4th,Tech Workshop,Workshop,3,The event was okay but could be improved.,Add more hands-on activities.,0.5,Positive
+21-01-2024 07:05,STU1195,MECH,4th,Cultural Fest,Cultural,5,The event was very informative and well organized.,Improve sound quality.,0.2,Neutral
+08-01-2024 03:46,STU1196,IT,2nd,AI Seminar,Seminar,2,The audio system was bad.,Better seating arrangement needed.,-0.6999999999999998,Negative
+15-01-2024 22:45,STU1197,CIVIL,4th,Robotics Demo,Workshop,2,Very lengthy and not useful.,Increase Q&A time.,0.02500000000000001,Neutral
+26-01-2024 22:49,STU1198,ECE,2nd,Tech Workshop,Workshop,5,Great management and smooth flow.,Provide refreshments.,0.6000000000000001,Positive
+28-01-2024 08:56,STU1199,CIVIL,3rd,Guest Lecture,Lecture,4,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+26-01-2024 14:14,STU1200,ECE,4th,Guest Lecture,Lecture,1,Not satisfied; the content was too basic.,Increase Q&A time.,-0.125,Neutral
+29-01-2024 04:18,STU1201,EEE,4th,Guest Lecture,Lecture,1,Speaker was not engaging.,Improve sound quality.,-0.2,Neutral
+08-01-2024 13:15,STU1202,MECH,1st,AI Seminar,Seminar,3,"Good, but timing could be better.",Increase Q&A time.,0.6,Positive
+04-02-2024 05:07,STU1203,EEE,2nd,Hackathon,Hackathon,4,The speaker was excellent and engaging.,Improve sound quality.,0.7,Positive
+12-01-2024 07:27,STU1204,CIVIL,4th,Guest Lecture,Lecture,5,"Loved the event, very useful.",Provide refreshments.,0.5449999999999999,Positive
+20-01-2024 21:10,STU1205,IT,4th,Tech Workshop,Workshop,3,The event was okay but could be improved.,Need more interactive sessions.,0.5,Positive
+01-02-2024 07:50,STU1206,EEE,2nd,Hackathon,Hackathon,5,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+18-01-2024 05:38,STU1207,EEE,3rd,Cultural Fest,Cultural,3,Average experience overall.,Need more interactive sessions.,-0.075,Neutral
+28-01-2024 13:22,STU1208,MECH,1st,AI Seminar,Seminar,3,"The session was decent, nothing exceptional.",Reduce event duration.,0.41666666666666663,Positive
+07-01-2024 12:37,STU1209,CIVIL,3rd,Hackathon,Hackathon,5,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+28-01-2024 05:17,STU1210,EEE,1st,AI Seminar,Seminar,2,The audio system was bad.,Increase Q&A time.,-0.6999999999999998,Negative
+31-01-2024 04:20,STU1211,CIVIL,2nd,Tech Workshop,Workshop,3,Average experience overall.,Reduce event duration.,-0.075,Neutral
+03-02-2024 03:32,STU1212,CSE,4th,Guest Lecture,Lecture,5,"Loved the event, very useful.",Add more hands-on activities.,0.5449999999999999,Positive
+06-01-2024 05:09,STU1213,CSE,4th,Cultural Fest,Cultural,3,"The session was decent, nothing exceptional.",Provide refreshments.,0.41666666666666663,Positive
+01-02-2024 19:23,STU1214,IT,3rd,Guest Lecture,Lecture,5,The speaker was excellent and engaging.,Better seating arrangement needed.,0.7,Positive
+02-01-2024 05:19,STU1215,EEE,3rd,Hackathon,Hackathon,2,Very lengthy and not useful.,Better seating arrangement needed.,0.02500000000000001,Neutral
+03-01-2024 09:03,STU1216,ECE,2nd,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Reduce event duration.,0.41666666666666663,Positive
+23-01-2024 06:43,STU1217,EEE,1st,Hackathon,Hackathon,4,The event was very informative and well organized.,Improve sound quality.,0.2,Neutral
+29-01-2024 09:27,STU1218,EEE,3rd,Hackathon,Hackathon,4,"Great session, I learned a lot!",Add more hands-on activities.,1.0,Positive
+02-01-2024 21:55,STU1219,IT,2nd,Hackathon,Hackathon,3,"The session was decent, nothing exceptional.",Reduce event duration.,0.41666666666666663,Positive
+10-01-2024 12:45,STU1220,ECE,4th,Cultural Fest,Cultural,2,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+24-01-2024 03:40,STU1221,ECE,2nd,Cultural Fest,Cultural,5,Great management and smooth flow.,Add more hands-on activities.,0.6000000000000001,Positive
+07-01-2024 13:25,STU1222,ECE,1st,AI Seminar,Seminar,1,Speaker was not engaging.,Need more interactive sessions.,-0.2,Neutral
+02-01-2024 12:44,STU1223,ECE,4th,AI Seminar,Seminar,1,The event was boring and poorly organized.,Improve event coordination.,-0.7,Negative
+05-01-2024 20:51,STU1224,CSE,2nd,Tech Workshop,Workshop,5,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+12-01-2024 23:32,STU1225,IT,2nd,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+02-02-2024 17:19,STU1226,ECE,1st,Cultural Fest,Cultural,3,Average experience overall.,Add more hands-on activities.,-0.075,Neutral
+04-01-2024 17:15,STU1227,CIVIL,4th,AI Seminar,Seminar,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+07-01-2024 17:21,STU1228,ECE,1st,Robotics Demo,Workshop,4,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+01-01-2024 09:54,STU1229,MECH,1st,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Better seating arrangement needed.,1.0,Positive
+04-01-2024 12:26,STU1230,CIVIL,3rd,Guest Lecture,Lecture,5,The speaker was excellent and engaging.,Increase Q&A time.,0.7,Positive
+01-01-2024 05:42,STU1231,ECE,2nd,Guest Lecture,Lecture,3,"The session was decent, nothing exceptional.",Add more hands-on activities.,0.41666666666666663,Positive
+27-01-2024 02:53,STU1232,CSE,3rd,AI Seminar,Seminar,4,The speaker was excellent and engaging.,Need more interactive sessions.,0.7,Positive
+28-01-2024 22:06,STU1233,EEE,3rd,Robotics Demo,Workshop,3,The event was okay but could be improved.,Need more interactive sessions.,0.5,Positive
+07-01-2024 02:34,STU1234,MECH,3rd,Robotics Demo,Workshop,2,Bad coordination and poor management.,Provide refreshments.,-0.5499999999999999,Negative
+02-01-2024 07:37,STU1235,CIVIL,4th,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+03-02-2024 21:12,STU1236,MECH,1st,Robotics Demo,Workshop,3,"Good, but timing could be better.",Better seating arrangement needed.,0.6,Positive
+07-01-2024 13:10,STU1237,CIVIL,4th,Cultural Fest,Cultural,3,Content was fine but not very engaging.,Provide refreshments.,0.13141025641025642,Neutral
+18-01-2024 23:39,STU1238,ECE,1st,AI Seminar,Seminar,2,Very lengthy and not useful.,Reduce event duration.,0.02500000000000001,Neutral
+16-01-2024 14:22,STU1239,MECH,2nd,Robotics Demo,Workshop,2,The event was boring and poorly organized.,Improve sound quality.,-0.7,Negative
+04-01-2024 22:23,STU1240,IT,4th,AI Seminar,Seminar,5,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+06-01-2024 10:42,STU1241,IT,1st,Tech Workshop,Workshop,2,The event was boring and poorly organized.,Need more interactive sessions.,-0.7,Negative
+13-01-2024 17:34,STU1242,IT,1st,Cultural Fest,Cultural,1,Not satisfied; the content was too basic.,Reduce event duration.,-0.125,Neutral
+05-01-2024 13:07,STU1243,CSE,3rd,Tech Workshop,Workshop,3,The event was okay but could be improved.,Increase Q&A time.,0.5,Positive
+17-01-2024 10:33,STU1244,CIVIL,4th,Hackathon,Hackathon,5,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+13-01-2024 07:28,STU1245,ECE,3rd,Robotics Demo,Workshop,3,Average experience overall.,Need more interactive sessions.,-0.075,Neutral
+17-01-2024 14:57,STU1246,CSE,3rd,Cultural Fest,Cultural,2,Not satisfied; the content was too basic.,Improve sound quality.,-0.125,Neutral
+20-01-2024 23:36,STU1247,EEE,2nd,Robotics Demo,Workshop,2,The audio system was bad.,Increase Q&A time.,-0.6999999999999998,Negative
+11-01-2024 11:19,STU1248,MECH,2nd,Tech Workshop,Workshop,3,Content was fine but not very engaging.,Improve sound quality.,0.13141025641025642,Neutral
+12-01-2024 21:37,STU1249,ECE,4th,Robotics Demo,Workshop,2,Very lengthy and not useful.,Increase Q&A time.,0.02500000000000001,Neutral
+03-02-2024 06:28,STU1250,ECE,4th,Robotics Demo,Workshop,1,The audio system was bad.,Improve event coordination.,-0.6999999999999998,Negative
+31-01-2024 18:49,STU1251,ECE,3rd,Hackathon,Hackathon,3,"Good, but timing could be better.",Improve event coordination.,0.6,Positive
+23-01-2024 16:34,STU1252,IT,2nd,Guest Lecture,Lecture,3,The event was okay but could be improved.,Increase Q&A time.,0.5,Positive
+19-01-2024 16:58,STU1253,CSE,4th,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+26-01-2024 07:53,STU1254,MECH,2nd,Tech Workshop,Workshop,5,The event was very informative and well organized.,Reduce event duration.,0.2,Neutral
+16-01-2024 05:44,STU1255,MECH,2nd,Hackathon,Hackathon,3,Content was fine but not very engaging.,Provide refreshments.,0.13141025641025642,Neutral
+13-01-2024 22:58,STU1256,CSE,2nd,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+28-01-2024 02:46,STU1257,IT,3rd,Tech Workshop,Workshop,4,The event was very informative and well organized.,Increase Q&A time.,0.2,Neutral
+17-01-2024 07:39,STU1258,IT,3rd,Guest Lecture,Lecture,5,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+16-01-2024 00:31,STU1259,MECH,1st,Tech Workshop,Workshop,3,The event was okay but could be improved.,Add more hands-on activities.,0.5,Positive
+26-01-2024 00:44,STU1260,EEE,2nd,Tech Workshop,Workshop,2,Speaker was not engaging.,Reduce event duration.,-0.2,Neutral
+18-01-2024 22:47,STU1261,CSE,4th,Cultural Fest,Cultural,4,The speaker was excellent and engaging.,Improve sound quality.,0.7,Positive
+10-01-2024 00:59,STU1262,ECE,1st,Tech Workshop,Workshop,3,Average experience overall.,Improve sound quality.,-0.075,Neutral
+24-01-2024 07:26,STU1263,MECH,4th,Tech Workshop,Workshop,5,The event was very informative and well organized.,Reduce event duration.,0.2,Neutral
+29-01-2024 13:01,STU1264,CSE,2nd,AI Seminar,Seminar,5,The event was very informative and well organized.,Increase Q&A time.,0.2,Neutral
+03-01-2024 12:17,STU1265,MECH,2nd,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+26-01-2024 12:21,STU1266,ECE,2nd,Cultural Fest,Cultural,4,The event was very informative and well organized.,Provide refreshments.,0.2,Neutral
+07-01-2024 21:52,STU1267,CIVIL,2nd,Cultural Fest,Cultural,3,The event was okay but could be improved.,Add more hands-on activities.,0.5,Positive
+24-01-2024 17:46,STU1268,EEE,1st,Hackathon,Hackathon,5,Great management and smooth flow.,Need more interactive sessions.,0.6000000000000001,Positive
+03-02-2024 00:32,STU1269,EEE,2nd,Guest Lecture,Lecture,2,The audio system was bad.,Provide refreshments.,-0.6999999999999998,Negative
+27-01-2024 14:53,STU1270,ECE,3rd,Cultural Fest,Cultural,2,The audio system was bad.,Improve sound quality.,-0.6999999999999998,Negative
+08-01-2024 01:55,STU1271,ECE,2nd,Hackathon,Hackathon,1,Not satisfied; the content was too basic.,Better seating arrangement needed.,-0.125,Neutral
+09-01-2024 23:11,STU1272,CIVIL,2nd,AI Seminar,Seminar,3,The event was okay but could be improved.,Need more interactive sessions.,0.5,Positive
+25-01-2024 04:52,STU1273,EEE,2nd,Robotics Demo,Workshop,2,The audio system was bad.,Improve event coordination.,-0.6999999999999998,Negative
+07-01-2024 18:16,STU1274,CIVIL,4th,AI Seminar,Seminar,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+18-01-2024 17:44,STU1275,MECH,3rd,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Better seating arrangement needed.,0.4,Positive
+14-01-2024 18:05,STU1276,MECH,3rd,Robotics Demo,Workshop,1,The audio system was bad.,Provide refreshments.,-0.6999999999999998,Negative
+06-01-2024 08:59,STU1277,EEE,1st,Robotics Demo,Workshop,2,Speaker was not engaging.,Need more interactive sessions.,-0.2,Neutral
+16-01-2024 15:09,STU1278,CSE,1st,Hackathon,Hackathon,5,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+13-01-2024 20:50,STU1279,CSE,3rd,AI Seminar,Seminar,5,The speaker was excellent and engaging.,Better seating arrangement needed.,0.7,Positive
+20-01-2024 10:06,STU1280,MECH,3rd,Tech Workshop,Workshop,4,"Loved the event, very useful.",Improve event coordination.,0.5449999999999999,Positive
+08-01-2024 19:49,STU1281,MECH,4th,Tech Workshop,Workshop,4,"Great session, I learned a lot!",Improve event coordination.,1.0,Positive
+14-01-2024 16:40,STU1282,CSE,3rd,Hackathon,Hackathon,5,"Loved the event, very useful.",Improve sound quality.,0.5449999999999999,Positive
+23-01-2024 07:14,STU1283,ECE,3rd,Hackathon,Hackathon,2,Not satisfied; the content was too basic.,Improve event coordination.,-0.125,Neutral
+12-01-2024 06:02,STU1284,ECE,3rd,Hackathon,Hackathon,5,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+23-01-2024 02:51,STU1285,IT,4th,Tech Workshop,Workshop,5,Great management and smooth flow.,Reduce event duration.,0.6000000000000001,Positive
+28-01-2024 12:54,STU1286,EEE,3rd,Hackathon,Hackathon,4,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+13-01-2024 19:58,STU1287,ECE,2nd,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Improve event coordination.,0.41666666666666663,Positive
+24-01-2024 01:08,STU1288,ECE,2nd,Tech Workshop,Workshop,1,Not satisfied; the content was too basic.,Better seating arrangement needed.,-0.125,Neutral
+08-01-2024 10:13,STU1289,MECH,4th,Hackathon,Hackathon,5,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+23-01-2024 01:40,STU1290,CSE,4th,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Improve sound quality.,0.4,Positive
+28-01-2024 02:01,STU1291,CSE,4th,Robotics Demo,Workshop,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+03-01-2024 20:18,STU1292,CIVIL,3rd,Guest Lecture,Lecture,4,Amazing experience; very well coordinated.,Better seating arrangement needed.,0.4,Positive
+04-01-2024 17:35,STU1293,EEE,4th,Tech Workshop,Workshop,5,Great management and smooth flow.,Need more interactive sessions.,0.6000000000000001,Positive
+16-01-2024 01:51,STU1294,CSE,1st,Guest Lecture,Lecture,1,The event was boring and poorly organized.,Add more hands-on activities.,-0.7,Negative
+03-01-2024 05:58,STU1295,CSE,2nd,Hackathon,Hackathon,5,Great management and smooth flow.,Improve sound quality.,0.6000000000000001,Positive
+31-01-2024 12:41,STU1296,EEE,2nd,Tech Workshop,Workshop,1,Speaker was not engaging.,Improve sound quality.,-0.2,Neutral
+03-02-2024 04:14,STU1297,ECE,3rd,AI Seminar,Seminar,2,The audio system was bad.,Add more hands-on activities.,-0.6999999999999998,Negative
+17-01-2024 13:30,STU1298,IT,4th,Robotics Demo,Workshop,3,Average experience overall.,Reduce event duration.,-0.075,Neutral
+30-01-2024 07:16,STU1299,ECE,1st,Tech Workshop,Workshop,3,The event was okay but could be improved.,Add more hands-on activities.,0.5,Positive
+30-01-2024 04:28,STU1300,IT,3rd,Robotics Demo,Workshop,5,Great management and smooth flow.,Increase Q&A time.,0.6000000000000001,Positive
+15-01-2024 02:22,STU1301,MECH,2nd,Cultural Fest,Cultural,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+26-01-2024 16:42,STU1302,CIVIL,3rd,Robotics Demo,Workshop,5,"Loved the event, very useful.",Increase Q&A time.,0.5449999999999999,Positive
+15-01-2024 22:19,STU1303,IT,4th,Tech Workshop,Workshop,2,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+25-01-2024 19:36,STU1304,MECH,4th,Robotics Demo,Workshop,1,Bad coordination and poor management.,Better seating arrangement needed.,-0.5499999999999999,Negative
+11-01-2024 03:00,STU1305,IT,4th,Cultural Fest,Cultural,3,Average experience overall.,Need more interactive sessions.,-0.075,Neutral
+29-01-2024 10:46,STU1306,CIVIL,4th,Hackathon,Hackathon,4,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+30-01-2024 09:25,STU1307,IT,2nd,Tech Workshop,Workshop,2,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+13-01-2024 06:48,STU1308,ECE,4th,Cultural Fest,Cultural,4,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+26-01-2024 19:38,STU1309,ECE,3rd,Tech Workshop,Workshop,4,"Loved the event, very useful.",Better seating arrangement needed.,0.5449999999999999,Positive
+07-01-2024 22:18,STU1310,EEE,4th,Cultural Fest,Cultural,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+04-01-2024 14:56,STU1311,CIVIL,2nd,Robotics Demo,Workshop,5,"Great session, I learned a lot!",Improve sound quality.,1.0,Positive
+17-01-2024 12:19,STU1312,EEE,4th,Hackathon,Hackathon,4,"Loved the event, very useful.",Add more hands-on activities.,0.5449999999999999,Positive
+20-01-2024 11:02,STU1313,MECH,4th,Cultural Fest,Cultural,4,Great management and smooth flow.,Reduce event duration.,0.6000000000000001,Positive
+03-01-2024 22:07,STU1314,CIVIL,1st,AI Seminar,Seminar,4,The event was very informative and well organized.,Reduce event duration.,0.2,Neutral
+04-02-2024 07:31,STU1315,CIVIL,1st,Guest Lecture,Lecture,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+08-01-2024 14:18,STU1316,IT,4th,AI Seminar,Seminar,2,The event was boring and poorly organized.,Provide refreshments.,-0.7,Negative
+20-01-2024 14:39,STU1317,EEE,1st,AI Seminar,Seminar,4,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+10-01-2024 18:44,STU1318,CSE,2nd,Tech Workshop,Workshop,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+27-01-2024 06:47,STU1319,IT,4th,Hackathon,Hackathon,1,Not satisfied; the content was too basic.,Improve event coordination.,-0.125,Neutral
+04-01-2024 16:57,STU1320,EEE,2nd,Hackathon,Hackathon,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+30-01-2024 13:24,STU1321,MECH,3rd,Tech Workshop,Workshop,3,"Good, but timing could be better.",Provide refreshments.,0.6,Positive
+02-01-2024 04:31,STU1322,IT,4th,Cultural Fest,Cultural,2,Not satisfied; the content was too basic.,Increase Q&A time.,-0.125,Neutral
+17-01-2024 23:54,STU1323,MECH,3rd,Cultural Fest,Cultural,4,The event was very informative and well organized.,Provide refreshments.,0.2,Neutral
+17-01-2024 02:15,STU1324,MECH,4th,Cultural Fest,Cultural,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+12-01-2024 11:03,STU1325,MECH,2nd,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+04-01-2024 22:30,STU1326,EEE,1st,Tech Workshop,Workshop,3,"Good, but timing could be better.",Increase Q&A time.,0.6,Positive
+01-01-2024 06:56,STU1327,EEE,3rd,AI Seminar,Seminar,4,"Great session, I learned a lot!",Better seating arrangement needed.,1.0,Positive
+02-01-2024 14:23,STU1328,ECE,2nd,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+12-01-2024 22:29,STU1329,IT,4th,Hackathon,Hackathon,3,The event was okay but could be improved.,Provide refreshments.,0.5,Positive
+14-01-2024 10:24,STU1330,MECH,4th,Cultural Fest,Cultural,2,Bad coordination and poor management.,Need more interactive sessions.,-0.5499999999999999,Negative
+07-01-2024 12:14,STU1331,MECH,4th,Tech Workshop,Workshop,4,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+18-01-2024 05:01,STU1332,ECE,2nd,Hackathon,Hackathon,1,The audio system was bad.,Increase Q&A time.,-0.6999999999999998,Negative
+29-01-2024 04:30,STU1333,ECE,3rd,Tech Workshop,Workshop,4,The speaker was excellent and engaging.,Need more interactive sessions.,0.7,Positive
+09-01-2024 15:41,STU1334,IT,1st,AI Seminar,Seminar,4,Great management and smooth flow.,Need more interactive sessions.,0.6000000000000001,Positive
+25-01-2024 15:49,STU1335,CSE,4th,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+01-01-2024 19:27,STU1336,IT,1st,Cultural Fest,Cultural,3,The event was okay but could be improved.,Improve sound quality.,0.5,Positive
+31-01-2024 20:45,STU1337,MECH,1st,Robotics Demo,Workshop,4,Amazing experience; very well coordinated.,Increase Q&A time.,0.4,Positive
+03-01-2024 11:20,STU1338,CIVIL,2nd,Guest Lecture,Lecture,5,Great management and smooth flow.,Better seating arrangement needed.,0.6000000000000001,Positive
+04-01-2024 13:21,STU1339,EEE,4th,Cultural Fest,Cultural,5,The speaker was excellent and engaging.,Reduce event duration.,0.7,Positive
+02-02-2024 05:24,STU1340,IT,2nd,Robotics Demo,Workshop,5,The speaker was excellent and engaging.,Reduce event duration.,0.7,Positive
+15-01-2024 16:08,STU1341,IT,2nd,Guest Lecture,Lecture,3,"The session was decent, nothing exceptional.",Improve event coordination.,0.41666666666666663,Positive
+18-01-2024 00:59,STU1342,CIVIL,4th,Cultural Fest,Cultural,1,Speaker was not engaging.,Improve sound quality.,-0.2,Neutral
+23-01-2024 08:36,STU1343,CIVIL,1st,Hackathon,Hackathon,5,The event was very informative and well organized.,Provide refreshments.,0.2,Neutral
+04-02-2024 10:57,STU1344,ECE,4th,AI Seminar,Seminar,4,The speaker was excellent and engaging.,Improve event coordination.,0.7,Positive
+24-01-2024 10:01,STU1345,CSE,3rd,Tech Workshop,Workshop,3,Average experience overall.,Improve sound quality.,-0.075,Neutral
+10-01-2024 14:54,STU1346,IT,2nd,Cultural Fest,Cultural,4,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+24-01-2024 12:35,STU1347,EEE,4th,Robotics Demo,Workshop,4,The speaker was excellent and engaging.,Increase Q&A time.,0.7,Positive
+02-02-2024 10:01,STU1348,ECE,3rd,Guest Lecture,Lecture,3,The event was okay but could be improved.,Improve event coordination.,0.5,Positive
+29-01-2024 11:08,STU1349,MECH,4th,AI Seminar,Seminar,5,The speaker was excellent and engaging.,Need more interactive sessions.,0.7,Positive
+10-01-2024 03:43,STU1350,MECH,1st,Hackathon,Hackathon,2,Very lengthy and not useful.,Increase Q&A time.,0.02500000000000001,Neutral
+27-01-2024 18:06,STU1351,MECH,1st,Tech Workshop,Workshop,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+20-01-2024 20:44,STU1352,ECE,2nd,AI Seminar,Seminar,5,The speaker was excellent and engaging.,Improve event coordination.,0.7,Positive
+28-01-2024 01:31,STU1353,MECH,3rd,AI Seminar,Seminar,4,The speaker was excellent and engaging.,Better seating arrangement needed.,0.7,Positive
+05-01-2024 01:37,STU1354,IT,4th,Hackathon,Hackathon,5,Amazing experience; very well coordinated.,Better seating arrangement needed.,0.4,Positive
+16-01-2024 02:35,STU1355,MECH,3rd,AI Seminar,Seminar,5,Great management and smooth flow.,Improve sound quality.,0.6000000000000001,Positive
+13-01-2024 08:55,STU1356,MECH,1st,Tech Workshop,Workshop,2,Very lengthy and not useful.,Improve sound quality.,0.02500000000000001,Neutral
+06-01-2024 02:15,STU1357,MECH,1st,Tech Workshop,Workshop,5,Amazing experience; very well coordinated.,Improve sound quality.,0.4,Positive
+03-02-2024 08:31,STU1358,EEE,1st,Guest Lecture,Lecture,2,Not satisfied; the content was too basic.,Improve event coordination.,-0.125,Neutral
+23-01-2024 07:46,STU1359,MECH,3rd,Guest Lecture,Lecture,3,"Good, but timing could be better.",Add more hands-on activities.,0.6,Positive
+29-01-2024 06:25,STU1360,EEE,3rd,AI Seminar,Seminar,5,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+07-01-2024 01:57,STU1361,ECE,1st,Tech Workshop,Workshop,1,Speaker was not engaging.,Add more hands-on activities.,-0.2,Neutral
+30-01-2024 07:32,STU1362,CSE,3rd,Robotics Demo,Workshop,2,The audio system was bad.,Improve event coordination.,-0.6999999999999998,Negative
+28-01-2024 01:02,STU1363,IT,1st,AI Seminar,Seminar,4,"Loved the event, very useful.",Need more interactive sessions.,0.5449999999999999,Positive
+04-02-2024 17:16,STU1364,ECE,3rd,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+11-01-2024 11:40,STU1365,CSE,1st,AI Seminar,Seminar,3,The event was okay but could be improved.,Add more hands-on activities.,0.5,Positive
+04-01-2024 03:43,STU1366,ECE,1st,Robotics Demo,Workshop,4,"Loved the event, very useful.",Provide refreshments.,0.5449999999999999,Positive
+16-01-2024 08:23,STU1367,CIVIL,4th,Robotics Demo,Workshop,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+24-01-2024 13:00,STU1368,MECH,1st,Tech Workshop,Workshop,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+14-01-2024 00:17,STU1369,ECE,1st,Tech Workshop,Workshop,4,"Loved the event, very useful.",Reduce event duration.,0.5449999999999999,Positive
+18-01-2024 22:23,STU1370,CIVIL,3rd,Guest Lecture,Lecture,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+12-01-2024 21:12,STU1371,CIVIL,3rd,Tech Workshop,Workshop,4,"Loved the event, very useful.",Add more hands-on activities.,0.5449999999999999,Positive
+25-01-2024 22:57,STU1372,MECH,2nd,Hackathon,Hackathon,5,The speaker was excellent and engaging.,Better seating arrangement needed.,0.7,Positive
+18-01-2024 01:40,STU1373,CSE,4th,Cultural Fest,Cultural,2,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+16-01-2024 08:00,STU1374,CIVIL,1st,Tech Workshop,Workshop,1,The event was boring and poorly organized.,Improve sound quality.,-0.7,Negative
+24-01-2024 05:06,STU1375,EEE,1st,Cultural Fest,Cultural,3,"Good, but timing could be better.",Reduce event duration.,0.6,Positive
+25-01-2024 16:26,STU1376,IT,1st,Robotics Demo,Workshop,3,Average experience overall.,Increase Q&A time.,-0.075,Neutral
+04-02-2024 12:44,STU1377,EEE,4th,Tech Workshop,Workshop,4,"Great session, I learned a lot!",Provide refreshments.,1.0,Positive
+30-01-2024 04:02,STU1378,CSE,4th,Guest Lecture,Lecture,1,The event was boring and poorly organized.,Better seating arrangement needed.,-0.7,Negative
+04-02-2024 00:45,STU1379,CSE,4th,Guest Lecture,Lecture,3,Average experience overall.,Reduce event duration.,-0.075,Neutral
+03-02-2024 16:29,STU1380,MECH,1st,Robotics Demo,Workshop,3,The event was okay but could be improved.,Add more hands-on activities.,0.5,Positive
+31-01-2024 15:17,STU1381,CSE,2nd,Guest Lecture,Lecture,4,"Great session, I learned a lot!",Improve sound quality.,1.0,Positive
+25-01-2024 23:26,STU1382,EEE,1st,Hackathon,Hackathon,4,Great management and smooth flow.,Need more interactive sessions.,0.6000000000000001,Positive
+24-01-2024 11:59,STU1383,IT,4th,Tech Workshop,Workshop,3,"Good, but timing could be better.",Increase Q&A time.,0.6,Positive
+11-01-2024 09:43,STU1384,MECH,3rd,Tech Workshop,Workshop,5,Great management and smooth flow.,Provide refreshments.,0.6000000000000001,Positive
+24-01-2024 10:36,STU1385,IT,3rd,Cultural Fest,Cultural,1,Speaker was not engaging.,Increase Q&A time.,-0.2,Neutral
+13-01-2024 08:08,STU1386,CIVIL,1st,Hackathon,Hackathon,4,"Loved the event, very useful.",Add more hands-on activities.,0.5449999999999999,Positive
+16-01-2024 14:58,STU1387,CIVIL,4th,Tech Workshop,Workshop,1,Not satisfied; the content was too basic.,Better seating arrangement needed.,-0.125,Neutral
+30-01-2024 12:17,STU1388,CIVIL,1st,Guest Lecture,Lecture,3,Average experience overall.,Better seating arrangement needed.,-0.075,Neutral
+15-01-2024 19:40,STU1389,CIVIL,2nd,Hackathon,Hackathon,5,The speaker was excellent and engaging.,Provide refreshments.,0.7,Positive
+21-01-2024 17:16,STU1390,EEE,4th,Hackathon,Hackathon,4,"Great session, I learned a lot!",Add more hands-on activities.,1.0,Positive
+23-01-2024 13:39,STU1391,MECH,4th,Tech Workshop,Workshop,2,Speaker was not engaging.,Better seating arrangement needed.,-0.2,Neutral
+23-01-2024 10:01,STU1392,ECE,4th,Cultural Fest,Cultural,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+10-01-2024 01:13,STU1393,ECE,1st,Hackathon,Hackathon,3,Average experience overall.,Provide refreshments.,-0.075,Neutral
+06-01-2024 22:05,STU1394,IT,4th,Cultural Fest,Cultural,2,The event was boring and poorly organized.,Add more hands-on activities.,-0.7,Negative
+10-01-2024 15:31,STU1395,ECE,2nd,Guest Lecture,Lecture,3,The event was okay but could be improved.,Need more interactive sessions.,0.5,Positive
+05-01-2024 09:25,STU1396,IT,4th,Cultural Fest,Cultural,2,Speaker was not engaging.,Reduce event duration.,-0.2,Neutral
+02-02-2024 21:17,STU1397,CSE,1st,Hackathon,Hackathon,3,Average experience overall.,Need more interactive sessions.,-0.075,Neutral
+08-01-2024 15:23,STU1398,MECH,3rd,Robotics Demo,Workshop,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+03-02-2024 20:21,STU1399,IT,4th,Robotics Demo,Workshop,3,"The session was decent, nothing exceptional.",Better seating arrangement needed.,0.41666666666666663,Positive
+27-01-2024 16:09,STU1400,IT,4th,Robotics Demo,Workshop,4,The event was very informative and well organized.,Better seating arrangement needed.,0.2,Neutral
+18-01-2024 04:29,STU1401,EEE,3rd,Tech Workshop,Workshop,3,The event was okay but could be improved.,Better seating arrangement needed.,0.5,Positive
+22-01-2024 14:37,STU1402,ECE,3rd,AI Seminar,Seminar,4,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+11-01-2024 08:42,STU1403,MECH,1st,Cultural Fest,Cultural,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+21-01-2024 11:05,STU1404,MECH,1st,Cultural Fest,Cultural,5,The event was very informative and well organized.,Reduce event duration.,0.2,Neutral
+05-01-2024 03:04,STU1405,CSE,3rd,Guest Lecture,Lecture,2,Bad coordination and poor management.,Add more hands-on activities.,-0.5499999999999999,Negative
+03-01-2024 20:08,STU1406,CSE,4th,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Improve event coordination.,0.4,Positive
+03-02-2024 23:47,STU1407,IT,2nd,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Better seating arrangement needed.,0.4,Positive
+02-02-2024 18:22,STU1408,IT,2nd,Tech Workshop,Workshop,5,Great management and smooth flow.,Improve event coordination.,0.6000000000000001,Positive
+23-01-2024 12:06,STU1409,CIVIL,1st,Robotics Demo,Workshop,5,The speaker was excellent and engaging.,Improve sound quality.,0.7,Positive
+23-01-2024 00:42,STU1410,EEE,1st,Guest Lecture,Lecture,3,"Good, but timing could be better.",Improve sound quality.,0.6,Positive
+20-01-2024 06:14,STU1411,EEE,3rd,Robotics Demo,Workshop,5,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+15-01-2024 13:59,STU1412,EEE,3rd,Tech Workshop,Workshop,4,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+06-01-2024 19:56,STU1413,MECH,4th,Tech Workshop,Workshop,3,"Good, but timing could be better.",Improve sound quality.,0.6,Positive
+26-01-2024 13:02,STU1414,CSE,1st,AI Seminar,Seminar,4,"Loved the event, very useful.",Better seating arrangement needed.,0.5449999999999999,Positive
+31-01-2024 07:32,STU1415,ECE,3rd,Guest Lecture,Lecture,1,Speaker was not engaging.,Increase Q&A time.,-0.2,Neutral
+14-01-2024 23:36,STU1416,MECH,4th,Tech Workshop,Workshop,3,"Good, but timing could be better.",Improve sound quality.,0.6,Positive
+05-01-2024 13:18,STU1417,CSE,4th,Cultural Fest,Cultural,1,Bad coordination and poor management.,Increase Q&A time.,-0.5499999999999999,Negative
+27-01-2024 10:31,STU1418,CSE,4th,Guest Lecture,Lecture,3,Average experience overall.,Improve sound quality.,-0.075,Neutral
+30-01-2024 02:42,STU1419,EEE,2nd,Cultural Fest,Cultural,5,"Loved the event, very useful.",Provide refreshments.,0.5449999999999999,Positive
+03-01-2024 06:55,STU1420,MECH,1st,Robotics Demo,Workshop,3,Average experience overall.,Provide refreshments.,-0.075,Neutral
+29-01-2024 07:05,STU1421,CSE,4th,Cultural Fest,Cultural,3,The event was okay but could be improved.,Improve event coordination.,0.5,Positive
+02-02-2024 12:30,STU1422,ECE,4th,Tech Workshop,Workshop,5,"Loved the event, very useful.",Add more hands-on activities.,0.5449999999999999,Positive
+06-01-2024 08:08,STU1423,CIVIL,1st,Tech Workshop,Workshop,1,Speaker was not engaging.,Provide refreshments.,-0.2,Neutral
+27-01-2024 15:50,STU1424,CIVIL,1st,Cultural Fest,Cultural,4,"Great session, I learned a lot!",Improve sound quality.,1.0,Positive
+20-01-2024 16:27,STU1425,CIVIL,1st,Robotics Demo,Workshop,2,Bad coordination and poor management.,Add more hands-on activities.,-0.5499999999999999,Negative
+04-01-2024 07:19,STU1426,ECE,4th,Robotics Demo,Workshop,2,Not satisfied; the content was too basic.,Increase Q&A time.,-0.125,Neutral
+30-01-2024 17:52,STU1427,IT,2nd,AI Seminar,Seminar,3,Content was fine but not very engaging.,Reduce event duration.,0.13141025641025642,Neutral
+16-01-2024 16:06,STU1428,CIVIL,2nd,Guest Lecture,Lecture,5,Amazing experience; very well coordinated.,Better seating arrangement needed.,0.4,Positive
+06-01-2024 06:18,STU1429,CSE,2nd,Cultural Fest,Cultural,1,Bad coordination and poor management.,Improve event coordination.,-0.5499999999999999,Negative
+05-01-2024 00:41,STU1430,IT,3rd,Hackathon,Hackathon,4,"Loved the event, very useful.",Increase Q&A time.,0.5449999999999999,Positive
+25-01-2024 09:40,STU1431,MECH,3rd,Guest Lecture,Lecture,3,Content was fine but not very engaging.,Increase Q&A time.,0.13141025641025642,Neutral
+27-01-2024 07:41,STU1432,ECE,1st,Robotics Demo,Workshop,5,"Loved the event, very useful.",Improve sound quality.,0.5449999999999999,Positive
+30-01-2024 07:30,STU1433,CSE,2nd,AI Seminar,Seminar,4,The event was very informative and well organized.,Improve event coordination.,0.2,Neutral
+01-01-2024 22:15,STU1434,IT,3rd,Robotics Demo,Workshop,5,The event was very informative and well organized.,Better seating arrangement needed.,0.2,Neutral
+05-01-2024 01:04,STU1435,EEE,3rd,Tech Workshop,Workshop,1,Bad coordination and poor management.,Improve sound quality.,-0.5499999999999999,Negative
+16-01-2024 09:40,STU1436,IT,4th,AI Seminar,Seminar,5,The speaker was excellent and engaging.,Improve sound quality.,0.7,Positive
+08-01-2024 13:31,STU1437,CIVIL,1st,Cultural Fest,Cultural,3,The event was okay but could be improved.,Need more interactive sessions.,0.5,Positive
+01-02-2024 13:18,STU1438,CSE,1st,Cultural Fest,Cultural,4,The speaker was excellent and engaging.,Add more hands-on activities.,0.7,Positive
+28-01-2024 09:01,STU1439,MECH,3rd,Guest Lecture,Lecture,1,The audio system was bad.,Better seating arrangement needed.,-0.6999999999999998,Negative
+10-01-2024 06:45,STU1440,CSE,3rd,Guest Lecture,Lecture,2,The event was boring and poorly organized.,Add more hands-on activities.,-0.7,Negative
+05-01-2024 18:09,STU1441,IT,1st,Guest Lecture,Lecture,1,Very lengthy and not useful.,Add more hands-on activities.,0.02500000000000001,Neutral
+19-01-2024 19:14,STU1442,MECH,2nd,Hackathon,Hackathon,5,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+06-01-2024 02:26,STU1443,IT,3rd,Hackathon,Hackathon,5,The speaker was excellent and engaging.,Need more interactive sessions.,0.7,Positive
+08-01-2024 08:26,STU1444,CIVIL,2nd,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+01-01-2024 01:58,STU1445,IT,1st,AI Seminar,Seminar,1,The audio system was bad.,Increase Q&A time.,-0.6999999999999998,Negative
+11-01-2024 10:56,STU1446,CIVIL,4th,AI Seminar,Seminar,3,"Good, but timing could be better.",Increase Q&A time.,0.6,Positive
+15-01-2024 12:58,STU1447,IT,2nd,AI Seminar,Seminar,3,"Good, but timing could be better.",Improve sound quality.,0.6,Positive
+26-01-2024 05:41,STU1448,MECH,2nd,Robotics Demo,Workshop,5,The speaker was excellent and engaging.,Provide refreshments.,0.7,Positive
+21-01-2024 15:11,STU1449,MECH,3rd,Tech Workshop,Workshop,2,The event was boring and poorly organized.,Reduce event duration.,-0.7,Negative
+10-01-2024 01:53,STU1450,CIVIL,3rd,AI Seminar,Seminar,4,"Great session, I learned a lot!",Increase Q&A time.,1.0,Positive
+23-01-2024 05:20,STU1451,EEE,2nd,Hackathon,Hackathon,3,"Good, but timing could be better.",Improve sound quality.,0.6,Positive
+10-01-2024 10:53,STU1452,ECE,4th,Guest Lecture,Lecture,4,"Great session, I learned a lot!",Reduce event duration.,1.0,Positive
+30-01-2024 18:19,STU1453,MECH,3rd,Guest Lecture,Lecture,5,Great management and smooth flow.,Better seating arrangement needed.,0.6000000000000001,Positive
+28-01-2024 01:09,STU1454,IT,4th,Robotics Demo,Workshop,3,Content was fine but not very engaging.,Better seating arrangement needed.,0.13141025641025642,Neutral
+11-01-2024 12:21,STU1455,CSE,3rd,Guest Lecture,Lecture,3,The event was okay but could be improved.,Better seating arrangement needed.,0.5,Positive
+15-01-2024 13:16,STU1456,CIVIL,3rd,AI Seminar,Seminar,2,The audio system was bad.,Increase Q&A time.,-0.6999999999999998,Negative
+11-01-2024 07:44,STU1457,CIVIL,2nd,AI Seminar,Seminar,3,"The session was decent, nothing exceptional.",Improve sound quality.,0.41666666666666663,Positive
+19-01-2024 17:53,STU1458,IT,4th,Guest Lecture,Lecture,1,Not satisfied; the content was too basic.,Improve event coordination.,-0.125,Neutral
+27-01-2024 04:48,STU1459,IT,3rd,Robotics Demo,Workshop,5,"Loved the event, very useful.",Provide refreshments.,0.5449999999999999,Positive
+24-01-2024 11:08,STU1460,CIVIL,2nd,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Add more hands-on activities.,0.4,Positive
+07-01-2024 11:41,STU1461,CIVIL,4th,Robotics Demo,Workshop,5,The event was very informative and well organized.,Increase Q&A time.,0.2,Neutral
+02-02-2024 04:53,STU1462,MECH,3rd,AI Seminar,Seminar,4,The speaker was excellent and engaging.,Provide refreshments.,0.7,Positive
+15-01-2024 21:24,STU1463,ECE,4th,Robotics Demo,Workshop,3,The event was okay but could be improved.,Improve sound quality.,0.5,Positive
+25-01-2024 01:17,STU1464,ECE,3rd,Cultural Fest,Cultural,5,The speaker was excellent and engaging.,Improve event coordination.,0.7,Positive
+29-01-2024 06:49,STU1465,MECH,4th,Robotics Demo,Workshop,3,"Good, but timing could be better.",Need more interactive sessions.,0.6,Positive
+15-01-2024 20:33,STU1466,MECH,1st,Tech Workshop,Workshop,2,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+12-01-2024 08:42,STU1467,CSE,3rd,Hackathon,Hackathon,4,Amazing experience; very well coordinated.,Reduce event duration.,0.4,Positive
+02-01-2024 12:47,STU1468,IT,3rd,Robotics Demo,Workshop,4,"Great session, I learned a lot!",Need more interactive sessions.,1.0,Positive
+03-02-2024 05:46,STU1469,ECE,4th,Guest Lecture,Lecture,1,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+13-01-2024 10:01,STU1470,IT,3rd,Robotics Demo,Workshop,3,Content was fine but not very engaging.,Improve sound quality.,0.13141025641025642,Neutral
+23-01-2024 08:53,STU1471,ECE,4th,Hackathon,Hackathon,3,Average experience overall.,Improve sound quality.,-0.075,Neutral
+26-01-2024 17:40,STU1472,ECE,4th,Cultural Fest,Cultural,5,The event was very informative and well organized.,Need more interactive sessions.,0.2,Neutral
+28-01-2024 20:41,STU1473,ECE,1st,AI Seminar,Seminar,4,Great management and smooth flow.,Need more interactive sessions.,0.6000000000000001,Positive
+30-01-2024 06:28,STU1474,EEE,3rd,Tech Workshop,Workshop,3,Content was fine but not very engaging.,Reduce event duration.,0.13141025641025642,Neutral
+18-01-2024 23:44,STU1475,CSE,1st,AI Seminar,Seminar,5,Great management and smooth flow.,Improve sound quality.,0.6000000000000001,Positive
+13-01-2024 16:20,STU1476,IT,3rd,Cultural Fest,Cultural,5,Great management and smooth flow.,Improve sound quality.,0.6000000000000001,Positive
+07-01-2024 22:37,STU1477,EEE,1st,Guest Lecture,Lecture,5,The event was very informative and well organized.,Provide refreshments.,0.2,Neutral
+06-01-2024 23:44,STU1478,CIVIL,4th,Cultural Fest,Cultural,3,"The session was decent, nothing exceptional.",Add more hands-on activities.,0.41666666666666663,Positive
+13-01-2024 06:55,STU1479,ECE,3rd,AI Seminar,Seminar,4,"Loved the event, very useful.",Increase Q&A time.,0.5449999999999999,Positive
+27-01-2024 08:18,STU1480,CIVIL,2nd,Guest Lecture,Lecture,2,The event was boring and poorly organized.,Increase Q&A time.,-0.7,Negative
+10-01-2024 05:34,STU1481,EEE,4th,Guest Lecture,Lecture,4,The event was very informative and well organized.,Improve sound quality.,0.2,Neutral
+12-01-2024 20:28,STU1482,MECH,1st,AI Seminar,Seminar,5,Amazing experience; very well coordinated.,Provide refreshments.,0.4,Positive
+24-01-2024 08:15,STU1483,CIVIL,1st,Tech Workshop,Workshop,1,Very lengthy and not useful.,Need more interactive sessions.,0.02500000000000001,Neutral
+06-01-2024 18:48,STU1484,EEE,4th,Cultural Fest,Cultural,3,The event was okay but could be improved.,Increase Q&A time.,0.5,Positive
+17-01-2024 13:58,STU1485,IT,2nd,AI Seminar,Seminar,1,Bad coordination and poor management.,Need more interactive sessions.,-0.5499999999999999,Negative
+07-01-2024 21:28,STU1486,ECE,3rd,Tech Workshop,Workshop,2,Not satisfied; the content was too basic.,Increase Q&A time.,-0.125,Neutral
+02-02-2024 14:32,STU1487,CIVIL,2nd,Cultural Fest,Cultural,4,"Great session, I learned a lot!",Need more interactive sessions.,1.0,Positive
+18-01-2024 11:32,STU1488,IT,2nd,Cultural Fest,Cultural,5,Amazing experience; very well coordinated.,Need more interactive sessions.,0.4,Positive
+03-02-2024 05:59,STU1489,IT,4th,Cultural Fest,Cultural,2,Not satisfied; the content was too basic.,Improve sound quality.,-0.125,Neutral
+25-01-2024 23:54,STU1490,CIVIL,4th,Cultural Fest,Cultural,3,The event was okay but could be improved.,Improve event coordination.,0.5,Positive
+13-01-2024 10:20,STU1491,MECH,1st,AI Seminar,Seminar,2,Bad coordination and poor management.,Reduce event duration.,-0.5499999999999999,Negative
+08-01-2024 17:20,STU1492,MECH,1st,Cultural Fest,Cultural,3,Average experience overall.,Better seating arrangement needed.,-0.075,Neutral
+04-02-2024 11:59,STU1493,IT,4th,Cultural Fest,Cultural,5,The event was very informative and well organized.,Better seating arrangement needed.,0.2,Neutral
+15-01-2024 12:41,STU1494,ECE,3rd,Guest Lecture,Lecture,1,Not satisfied; the content was too basic.,Add more hands-on activities.,-0.125,Neutral
+26-01-2024 16:35,STU1495,CSE,2nd,Robotics Demo,Workshop,3,"The session was decent, nothing exceptional.",Add more hands-on activities.,0.41666666666666663,Positive
+11-01-2024 23:53,STU1496,MECH,2nd,Hackathon,Hackathon,3,The event was okay but could be improved.,Reduce event duration.,0.5,Positive
+24-01-2024 03:05,STU1497,IT,1st,Robotics Demo,Workshop,4,The speaker was excellent and engaging.,Reduce event duration.,0.7,Positive
+21-01-2024 03:19,STU1498,EEE,3rd,Guest Lecture,Lecture,3,"Good, but timing could be better.",Add more hands-on activities.,0.6,Positive
+17-01-2024 09:53,STU1499,CIVIL,3rd,AI Seminar,Seminar,3,"Good, but timing could be better.",Improve sound quality.,0.6,Positive
